@@ -1,0 +1,19 @@
+﻿ Simulador de descarte de lixo e poluição no rio
+Fingir que a pessoa está na vida dela de verdade e tomando decisões de descarte
+A medida que o lixo é jogado de forma errada, a poluição deve refletir isso.
+
+Atores:
+Lixeira
+Personagem
+Lixos: papel de bala, copo de plástico
+
+Personagem anda pela tela e pode descartar o lixo
+
+Vou utilizar dados do IBGE e da ANA.
+Vou utilizar imagens somente com Creative Commons BY.
+
+Táticas que uso para achar erros:
+Depuração
+Testar com valores diferentes
+
+
